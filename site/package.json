@@ -29,6 +29,7 @@
     "pagefind": "^1.6.0"
   },
   "resolutions": {
-    "undici": "^8.10.2"
+    "undici": "^8.10.2",
+    "fflate": "^0.7.5"
   }
 }
